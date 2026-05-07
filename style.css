@@ -1,0 +1,49 @@
+body{
+    background-color: whitesmoke;
+    font-family: Arial, sans-serif;
+}
+
+.title{
+    color: dimgray;
+    font-weight: bold;
+}
+
+.subtitle{
+    color: gray;
+    font-size: 18px;
+}
+
+.property-card{
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px lightgray;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.property-card:hover{
+    transform: translateY(-5px);
+}
+
+.property-card img{
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-title{
+    color: darkslategray;
+    font-weight: bold;
+}
+
+.card-text{
+    color: #555;
+}
+
+.contact-btn{
+    background-color: slategray;
+    border: none;
+}
+
+.contact-btn:hover{
+    background-color: dimgray;
+}
